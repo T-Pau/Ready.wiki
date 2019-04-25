@@ -33,6 +33,9 @@ Hardware keyboards are supported. Keys are mapped symbolically (they produce the
 - `Option-1` .. `Option-8` for `F1` .. `F8`
 - `Tab` for `Run/Stop`
 - `\` for `Restore` (For `Run/Stop-Restore` press `Tab` and `\` simultaneously.)
+- `` ` `` for `←`
+
+Due to limitations of iOS, long key presses are not supported; they are translated into repeatedly pressing the key. Hardware function keys are also not supported.
 
 ## MfI Controllers
 

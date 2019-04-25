@@ -26,4 +26,4 @@ While dragging, you can move one finger to move the cursor, and you can also rel
 
 # MfI Controllers
 
-MFi controllers are supported. Use either the dpad or the left thumbstick to move the stick. Press A for fire.
+MFi controllers are supported. Use either the dpad or the left thumbstick to move the stick. Press Ⓐ for fire.

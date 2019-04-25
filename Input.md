@@ -1,0 +1,29 @@
+# Touch Input
+
+## Keyboard
+
+The on-screen keyboard reflects the keyboard of the emulated C64 variant in appearance and layout. Simply touch a key to press it. Shit Lock is not supported.
+
+## Joystick
+
+The virtual joystick overlays the emulated screen. 
+
+The left two-thirds correspond to the stick: it is centered wherever you put down your finger. Drag in whichever direction you want to press the stick.
+
+The right third is the fire button, touch to press.
+
+## Mouse
+
+The virtual mouse overlays the emulated screen. It works similar to a trackpad on macOS.
+
+- One finger tab for left click.
+- Two finger tab for right click.
+- One finger drag to move the cursor.
+- Two finger drag to right-drag (move the cursor with right button pressed).
+- Three finger drag to drag (move the cursor with left button pressed).
+
+While dragging, you can move one finger to move the cursor, and you can also release one finger without ending the drag. This way, you can keep one or two fingers down while moving the cursor with the other finger.
+
+# MfI Controllers
+
+MFi controllers are supported. Use either the dpad or the left thumbstick to move the stick. Press A for fire.

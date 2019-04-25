@@ -24,6 +24,16 @@ The virtual mouse overlays the emulated screen. It works similar to a trackpad o
 
 While dragging, you can move one finger to move the cursor, and you can also release one finger without ending the drag. This way, you can keep one or two fingers down while moving the cursor with the other finger.
 
-# MfI Controllers
+# Peripherals
+
+## Hardware Keyboard
+
+Hardware keyboards are supported. Keys are mapped symbolically (they produce the corresponding character) rather than positional. Keys not present on a modern keyboard use the following shortcuts:
+
+- `Option-1` .. `Option-8` for `F1` .. `F8`
+- `Tab` for `Run/Stop`
+- `\` for `Restore` (For `Run/Stop-Restore` press `Tab` and `\` simultaneously.)
+
+## MfI Controllers
 
 MFi controllers are supported. Use either the dpad or the left thumbstick to move the stick. Press Ⓐ for fire.

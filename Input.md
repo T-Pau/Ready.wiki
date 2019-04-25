@@ -37,6 +37,6 @@ Hardware keyboards are supported. Keys are mapped symbolically (they produce the
 
 Due to limitations of iOS, long key presses are not supported; they are translated into repeatedly pressing the key. Hardware function keys are also not supported.
 
-## MfI Controllers
+## MfI Controller
 
 MFi controllers are supported. Use either the dpad or the left thumbstick to move the stick. Press Ⓐ for fire.

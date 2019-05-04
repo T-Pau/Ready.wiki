@@ -24,7 +24,7 @@ The virtual mouse overlays the emulated screen. It works similar to a trackpad o
 
 While dragging, you can move one finger to move the cursor, and you can also release one finger without ending the drag. This way, you can keep one or two fingers down while moving the cursor with the other finger.
 
-## Paddles
+## Paddle
 
 Drag left/right in the lower part of the screen to rotate paddle. Touch the upper part of the screen to press fire.
 

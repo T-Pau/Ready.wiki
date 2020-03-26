@@ -2,7 +2,7 @@
 
 ## Keyboard
 
-The on-screen keyboard reflects the keyboard of the emulated C64 variant in appearance and layout. Simply touch a key to press it. Shit Lock is not supported.
+The on-screen keyboard reflects the keyboard of the emulated C64 variant in appearance and layout. Simply touch a key to press it. Shift Lock is not supported.
 
 ## Joystick
 

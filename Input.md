@@ -2,7 +2,7 @@
 
 ## Keyboard
 
-The on-screen keyboard reflects the keyboard of the emulated C64 variant in appearance and layout. Simply touch a key to press it. Shift Lock is not supported.
+The on-screen keyboard reflects the keyboard of the emulated computer in appearance and layout. Simply touch a key to press it.
 
 ## Joystick
 
@@ -34,16 +34,16 @@ Touch the screen to put the light pen on the screen or aim the light gun at the 
 
 # Hardware Keyboard
 
-Hardware keyboards are supported. Keys are mapped symbolically (they produce the corresponding character) rather than positional. Keys not present on a modern keyboard use the following shortcuts:
+Hardware keyboards are supported. Keys are mapped symbolically (they produce the corresponding character) rather than positional. Keys not present on a modern keyboard use the following keys instead:
 
-- `Option-1` .. `Option-8` for `F1` .. `F8`
 - `Tab` for `Run/Stop`
-- `\` for `Restore` (For `Run/Stop-Restore` press `Tab` and `\` simultaneously.)
-- `` ` `` for `←`
-- `Caps Lock` for `C=`
+- `\` for `Restore`
+- `Escape` or `` ` `` for `←`
+- `Globe` or `Caps Lock` for `C=`
+- `Home` or `Command-Delete` for `Clear/Home`
+- `F8` for `Help` (C16, C116, Plus/4)
 
-Due to limitations of iOS, long key presses are not supported; they are translated into repeatedly pressing the key. Hardware function keys are also not supported.
-
+For keyboards without function keys, use `Command-1` through `Command-8` for `F1` through `F8`.
 # Apple Pencil
 
 The Apple Pencil acts like a normal touch. Multi-touch gestures do not work, since you cannot mix Apple Pencil and finger input at once.

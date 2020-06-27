@@ -56,7 +56,7 @@ MFi controllers are supported.
 
 ## Joystick
 
-Use either the dpad or the left thumbstick to move the stick. Press Ⓐ for fire.
+Use either the dpad or the left thumbstick to move the stick. Press Ⓐ for fire, Ⓑ for up (which is often used for jump), Ⓧ for fire 2 (on the Cheetah Annihilator).
 
 ## Paddle
 

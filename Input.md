@@ -60,4 +60,4 @@ Use either the dpad or the left thumbstick to move the stick. Press Ⓐ for fire
 
 ## Paddle
 
-Rotate the left tumbstick to move the paddle. Press Ⓐ for fire.
+Rotate the left thumbstick to move the paddle. Press Ⓐ for fire.

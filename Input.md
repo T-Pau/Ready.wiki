@@ -16,8 +16,8 @@ The right third is the fire button, touch to press.
 
 The virtual mouse overlays the emulated screen. It works similar to a trackpad on macOS.
 
-- One finger tab for left click.
-- Two finger tab for right click.
+- One finger tap for left click.
+- Two finger tap for right click.
 - One finger drag to move the cursor.
 - Two finger drag to right-drag (move the cursor with right button pressed).
 - Three finger drag to drag (move the cursor with left button pressed).
@@ -52,7 +52,7 @@ For Light Gun / Light Pen, press hard with the pencil to press the button or tri
 
 # MfI Controller
 
-MFi controllers are supported. 
+MfI controllers are supported. 
 
 ## Joystick
 
